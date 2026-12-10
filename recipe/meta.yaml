@@ -1,5 +1,5 @@
 {% set name = "bioimageio.core" %}
-{% set version = "0.12.0" %}
+{% set version = "0.12.1" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/bioimageio_core-{{ version }}.tar.gz
-  sha256: e3ff14ae1372c4fb6de6a1cb6dd3e79e274a1580c06672c299668c396769f1c2
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/bioimageio_core-{{ version }}.tar.gz
+  sha256: 3f74fef3d64b2134c63b8873fe1212bd7821c40e32461af9999cf555044832d3
 
 build:
   number: 0
