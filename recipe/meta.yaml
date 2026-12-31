@@ -23,7 +23,7 @@ requirements:
     - python {{ python_min }}
     - setuptools
   run:
-    - bioimageio.spec ==0.5.17.0
+    - bioimageio.spec ==0.5.19.0
     - dask
     - imagecodecs
     - imageio >=2.10
@@ -33,11 +33,14 @@ requirements:
     - pydantic >=2.7.0,<3
     - python >={{ python_min }}
     - ruyaml
+    - scikit-image >=0.19
     - scipy
     - tqdm
     - typing-extensions
     - xarray >=2023.01
-
+  run_constrained:
+    - pytorch >=1.6,<2.16
+    - cellpose <4.2
 test:
   imports:
     - bioimageio
